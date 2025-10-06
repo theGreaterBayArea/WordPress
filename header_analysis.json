@@ -1,0 +1,156 @@
+{
+  "summary": "Elementor Pro Header Update Guidance",
+  "reference_analysis": {
+    "site": "Reference Site (bombofficial.com)",
+    "url": "https://bombofficial.com",
+    "logo": {
+      "image": {
+        "src": "//bombofficial.com/cdn/shop/files/logo_02.png?v=1706231348&width=160",
+        "alt": "",
+        "class": [
+          "small--hide",
+          "image-element"
+        ]
+      },
+      "text": "",
+      "link": "/"
+    },
+    "navigation": {
+      "menu_items": [
+        {
+          "text": "HOME",
+          "href": "/",
+          "class": [
+            "site-nav__link"
+          ]
+        },
+        {
+          "text": "Dab Rig",
+          "href": "/collections/dab-rigs",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "Atomizer",
+          "href": "/collections/atomizer",
+          "class": [
+            "site-nav__dropdown-link"
+          ]
+        },
+        {
+          "text": "Glass",
+          "href": "/collections/bomb-erig-glass-top",
+          "class": [
+            "site-nav__dropdown-link"
+          ]
+        },
+        {
+          "text": "WHOLESALE",
+          "href": "/pages/wholesale",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "DROPSHIPPING",
+          "href": "/pages/dropshipping",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "SERVICE",
+          "href": "/pages/contact",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "RETURN",
+          "href": "/pages/return",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "BLOGS",
+          "href": "/blogs/blogs",
+          "class": [
+            "site-nav__link"
+          ]
+        },
+        {
+          "text": "AFFILIATE",
+          "href": "https://BOMBOFFICIAL.goaffpro.com",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        },
+        {
+          "text": "Win FREE BOMB New Release",
+          "href": "https://bombofficial.com/pages/bomb-erig-710-giveaway-1",
+          "class": [
+            "site-nav__dropdown-link",
+            "site-nav__dropdown-link--second-level"
+          ]
+        }
+      ],
+      "structure": "<ul class=\"site-nav site-navigation small--hide\"><li class=\"site-nav__item site-nav__expanded-item\">\n<a class=\"site-nav__link\" href=\"/\">\n          HOME\n        </a>\n</li><li class=\"site-nav__item site-nav__expanded-item site-nav--has-dropdown\">\n<details class=\"site-nav__details\" data-hover=\"true\" id=\"site-nav-item--2\">\n<summary aria-controls=\"site-nav-item--2\" aria-expanded=\"false\" class=\"site-nav__link site-nav__link--underline site-nav__link--has-dropdown\" data-link=\"/collections/bomb-erig-sho"
+    },
+    "contact_info": {
+      "phone": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n          "
+    },
+    "social_links": {},
+    "css_classes": [
+      "site-header"
+    ],
+    "structure": {
+      "has_logo": true,
+      "has_navigation": true,
+      "has_contact": true,
+      "has_social": false,
+      "layout_type": "standard"
+    }
+  },
+  "target_analysis": {
+    "site": "Target Site (bombofficial.us)",
+    "url": "https://bombofficial.us",
+    "logo": {},
+    "navigation": {},
+    "contact_info": {
+      "phone": "\n\n\n\n\n\n\n\n\n\n\n\n "
+    },
+    "social_links": {},
+    "css_classes": [
+      "elementor",
+      "elementor-63",
+      "elementor-location-header"
+    ],
+    "structure": {
+      "has_logo": false,
+      "has_navigation": false,
+      "has_contact": true,
+      "has_social": false,
+      "layout_type": "standard"
+    }
+  },
+  "recommendations": [
+    {
+      "element": "Logo",
+      "action": "Add logo widget",
+      "details": "Reference site has a logo that should be added to the target site"
+    },
+    {
+      "element": "Navigation Menu",
+      "action": "Update menu items",
+      "details": "Reference site has 11 menu items, target has 0"
+    }
+  ]
+}
