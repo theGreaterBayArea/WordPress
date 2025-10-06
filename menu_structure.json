@@ -1,0 +1,99 @@
+{
+  "menu_name": "Main Header Menu",
+  "menu_items": [
+    {
+      "title": "HOME",
+      "url": "/",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "title": "Dab Rig",
+      "url": "/collections/dab-rigs",
+      "parent": null,
+      "order": 2,
+      "children": [
+        {
+          "title": "Dab Rig",
+          "url": "/collections/dab-rigs",
+          "parent": "Dab Rig",
+          "order": 1
+        },
+        {
+          "title": "Atomizer",
+          "url": "/collections/atomizer",
+          "parent": "Dab Rig",
+          "order": 2
+        },
+        {
+          "title": "Glass",
+          "url": "/collections/bomb-erig-glass-top",
+          "parent": "Dab Rig",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "title": "Atomizer",
+      "url": "/collections/atomizer",
+      "parent": null,
+      "order": 3
+    },
+    {
+      "title": "Glass",
+      "url": "/collections/bomb-erig-glass-top",
+      "parent": null,
+      "order": 4
+    },
+    {
+      "title": "Services",
+      "url": "#",
+      "parent": null,
+      "order": 5,
+      "children": [
+        {
+          "title": "WHOLESALE",
+          "url": "/pages/wholesale",
+          "parent": "Services",
+          "order": 1
+        },
+        {
+          "title": "DROPSHIPPING",
+          "url": "/pages/dropshipping",
+          "parent": "Services",
+          "order": 2
+        },
+        {
+          "title": "SERVICE",
+          "url": "/pages/contact",
+          "parent": "Services",
+          "order": 3
+        },
+        {
+          "title": "RETURN",
+          "url": "/pages/return",
+          "parent": "Services",
+          "order": 4
+        },
+        {
+          "title": "AFFILIATE",
+          "url": "https://BOMBOFFICIAL.goaffpro.com",
+          "parent": "Services",
+          "order": 5
+        },
+        {
+          "title": "Win FREE BOMB New Release",
+          "url": "https://bombofficial.com/pages/bomb-erig-710-giveaway-1",
+          "parent": "Services",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "title": "BLOGS",
+      "url": "/blogs/blogs",
+      "parent": null,
+      "order": 6
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "header_template": {
+    "name": "Main Header",
+    "location": "header",
+    "widgets": [
+      {
+        "type": "image",
+        "settings": {
+          "image": {
+            "url": "//bombofficial.com/cdn/shop/files/logo_02.png?v=1706231348&width=160",
+            "alt": "BOMB Official Logo"
+          },
+          "link": {
+            "url": "/",
+            "is_external": false,
+            "nofollow": false
+          },
+          "image_size": "custom",
+          "image_custom_dimension": {
+            "width": 160,
+            "height": "auto"
+          },
+          "align": "left"
+        }
+      },
+      {
+        "type": "nav-menu",
+        "settings": {
+          "menu": "main-header-menu",
+          "layout": "horizontal",
+          "align": "center",
+          "dropdown": "default",
+          "text_align": "center"
+        }
+      },
+      {
+        "type": "text",
+        "settings": {
+          "text": "Contact: [Phone Number]",
+          "align": "right"
+        }
+      }
+    ],
+    "layout": {
+      "structure": "left-center-right",
+      "columns": 3,
+      "responsive": {
+        "mobile": "stack",
+        "tablet": "horizontal"
+      }
+    }
+  }
+}
