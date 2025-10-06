@@ -1,0 +1,61 @@
+
+# Manual WordPress Admin Access Instructions
+
+## Method 1: Direct Admin Access
+1. Open your web browser
+2. Navigate to: https://bombofficial.us/wp-admin
+3. Enter credentials:
+   - Username: ap13358521115@gmail.com
+   - Password: ap13358521115@gmail.com
+4. Click "Log In"
+
+## Method 2: If Login Fails
+1. Try password reset: https://bombofficial.us/wp-login.php?action=lostpassword
+2. Check if two-factor authentication is enabled
+3. Contact hosting provider if access is blocked
+
+## Method 3: Alternative Access Points
+1. Try: https://bombofficial.us/wp-login.php
+2. Try: https://bombofficial.us/wp-admin/admin.php
+3. Check if there's a custom admin URL
+
+## Once Logged In - Header Update Steps:
+
+### Step 1: Access Elementor
+1. Look for "Elementor" in the WordPress admin menu
+2. Click "Templates" → "Theme Builder"
+3. Or go to "Templates" → "Saved Templates"
+
+### Step 2: Create New Header
+1. Click "Add New" → "Header"
+2. Name it "BOMB Official Header"
+3. Click "Create Header"
+
+### Step 3: Use Elementor Editor
+1. The Elementor editor will open
+2. Follow the detailed guide in header_update_guide.md
+3. Use the reference site (bombofficial.com) as inspiration
+
+### Step 4: Key Elements to Add
+1. **Announcement Bar**: "BOMB ERIG Kit + HOT Knife Bundle — Save $30🔥"
+2. **Logo**: BOMB logo on the left
+3. **Navigation**: Main menu with HOME, SHOP, etc.
+4. **Icons**: Search, Cart, User account
+5. **Mobile Menu**: Responsive navigation
+
+### Step 5: Publish Header
+1. Click "Publish" when done
+2. Set display conditions to "Entire Site"
+3. Save and exit
+
+## Troubleshooting
+- If Elementor is not visible, it may need to be installed/activated
+- Check if Elementor Pro license is valid
+- Clear cache after making changes
+- Test on different devices and browsers
+
+## Reference Files Created
+- header_analysis.md: Detailed analysis of header differences
+- header_update_guide.md: Step-by-step implementation guide
+- wp_admin_helper.py: This helper script
+        
